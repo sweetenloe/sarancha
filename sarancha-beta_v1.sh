@@ -101,8 +101,6 @@ done
 sleep 0.2
 echo -ne "${CARRIAGE_RETURN}${CLEAR_LINE}"
 
-echo -e " Operational security tool for controlled environment sanitization."
-echo -e "                     Developed by: deadnomadZ                      "
 
 
 
